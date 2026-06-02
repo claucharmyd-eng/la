@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="La Cayenna Hotel & Restaurant - Une Expérience Hôtelière et Gastronomique de Luxe en Haïti. Situé à Croix-des-Bouquets, Haïti.">
+  <meta name="keywords" content="hôtel Haiti, restaurant luxe Haiti, Croix-des-Bouquets, La Cayenna, hôtel Haïti">
+  <meta property="og:title" content="La Cayenna Hotel & Restaurant | Luxe en Haïti">
+  <meta property="og:description" content="Confort, Luxe et Hospitalité en Haïti">
+  <title>La Cayenna Hotel & Restaurant | Croix-des-Bouquets, Haïti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Tenor+Sans&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --gold: #C9A84C;
+      --gold-light: #E8C97A;
+      --gold-dark: #9B7D35;
+      --gold-faint: rgba(201, 168, 76, 0.12);
+      --white: #FAFAF8;
+      --black: #0A0A0A;
+      --navy: #0D1B2A;
+      --navy-mid: #1A2D42;
+      --navy-light: #243447;
+      --cream: #F5F0E8;
+      --text-muted: rgba(250,250,248,0.55);
+      --text-light: rgba(250,250,248,0.85);
+      --border: rgba(201,168,76,0.25);
+      --shadow-gold: 0 0 40px rgba(201,168,76,0.15);
+      --shadow-deep: 0 30px 80px rgba(0,0,0,0.5);
+      --font-display: 'Cormorant Garamond', serif;
+      --font-ui: 'Tenor Sans', sans-serif;
+      --font-body: 'Raleway', sans-serif;
+      --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    ::selection { background: var(--gold); color: var(--black); }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ===== SCROLLBAR ===== */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--navy); }
+    ::-webkit-scrollbar-thumb { background: var(--gold-dark); border-radius: 3px; }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4, h5 { font-family: var(--font-display); font-weight: 400; line-height: 1.15; }
+    .display-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.5rem, 8vw, 8rem);
+      font-weight: 300;
+      letter-spacing: -0.02em;
+      line-height: 0.95;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4vw, 3.8rem);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+    .eyebrow {
+      font-family: var(--font-ui);
+      font-size: 0.7rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .gold-text { color: var(--gold); }
+    .italic { font-style: italic; }
+
+    /* ===== UTILITY ===== */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+    .container-wide { max-width: 1440px; margin: 0 auto; padding: 0 2rem; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+    .flex-center { display: flex; align-items: center; justify-content: center; }
+    .flex-between { display: flex; align-items: center; justify-content: space-between; }
+    .text-center { text-align: center; }
+
+    /* ===== GOLD DIVIDER ===== */
+    .divider {
+      display: flex; align-items: center; gap: 1rem; margin: 1.5rem auto; width: fit-content;
+    }
+    .divider::before, .divider::after {
+      content: ''; display: block; width: 60px; height: 1px; background: linear-gradient(to right, transparent, var(--gold));
+    }
+    .divider::after { background: linear-gradient(to left, transparent, var(--gold)); }
+    .divider-icon { color: var(--gold); font-size: 0.8rem; }
+
+    /* ===== BUTTONS ===== */
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      padding: 1rem 2.4rem;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black);
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      border: none; cursor: pointer;
+      clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+      transition: var(--transition);
+      position: relative; overflow: hidden;
+    }
+    .btn-primary::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .btn-primary:hover::before { opacity: 1; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 15px 40px rgba(201,168,76,0.4); }
+    .btn-primary span, .btn-primary svg { position: relative; z-index: 1; }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      padding: 0.9rem 2.2rem;
+      background: transparent;
+      color: var(--gold);
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .btn-outline:hover { background: var(--gold); color: var(--black); transform: translateY(-2px); }
+
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.5rem 0;
+      background: transparent; border: none;
+      color: var(--gold); cursor: pointer;
+      font-family: var(--font-ui);
+      font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+    .btn-ghost:hover { border-bottom-color: var(--gold); gap: 0.8rem; }
+
+    /* ===== LANGUAGE SWITCHER ===== */
+    #lang-switcher { display: none; }
+    body.lang-en .fr-text { display: none; }
+    body.lang-en .en-text { display: block !important; }
+    body.lang-cr .fr-text { display: none; }
+    body.lang-cr .cr-text { display: block !important; }
+    .en-text, .cr-text { display: none; }
+
+    /* ===== NAVIGATION ===== */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      padding: 1.5rem 0;
+      transition: all 0.5s ease;
+    }
+    #navbar.scrolled {
+      background: rgba(13, 27, 42, 0.97);
+      backdrop-filter: blur(20px);
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-deep);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo {
+      display: flex; flex-direction: column; align-items: flex-start;
+    }
+    .nav-logo-name {
+      font-family: var(--font-display);
+      font-size: 1.6rem; font-weight: 500;
+      color: var(--gold); line-height: 1;
+    }
+    .nav-logo-sub {
+      font-family: var(--font-ui);
+      font-size: 0.6rem; letter-spacing: 0.3em;
+      text-transform: uppercase; color: var(--text-muted);
+    }
+    .nav-links { display: flex; align-items: center; gap: 2.5rem; }
+    .nav-links a {
+      font-family: var(--font-ui);
+      font-size: 0.7rem; letter-spacing: 0.15em;
+      text-transform: uppercase; color: var(--text-light);
+      position: relative; transition: color 0.3s;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -3px; left: 0; right: 0;
+      height: 1px; background: var(--gold);
+      transform: scaleX(0); transition: transform 0.3s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-right { display: flex; align-items: center; gap: 1.5rem; }
+    .lang-btns { display: flex; gap: 0.4rem; }
+    .lang-btn {
+      background: none; border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 0.25rem 0.6rem; cursor: pointer;
+      transition: var(--transition);
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--gold); border-color: var(--gold); color: var(--black);
+    }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: 4px;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 1.5px;
+      background: var(--gold); transition: var(--transition);
+    }
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: var(--navy);
+      flex-direction: column; align-items: center; justify-content: center;
+      gap: 2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: var(--font-display);
+      font-size: 2rem; color: var(--white);
+      transition: color 0.3s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close {
+      position: absolute; top: 1.5rem; right: 2rem;
+      background: none; border: none;
+      color: var(--gold); font-size: 2rem; cursor: pointer;
+    }
+
+    /* ===== HERO SECTION ===== */
+    #hero {
+      min-height: 100vh; position: relative;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(160deg, rgba(13,27,42,0.75) 0%, rgba(13,27,42,0.3) 50%, rgba(13,27,42,0.85) 100%),
+        url('https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1800&q=90') center/cover no-repeat;
+      transform: scale(1.05);
+      animation: heroZoom 20s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1.05); }
+      to { transform: scale(1.12); }
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      padding-top: 120px;
+      max-width: 900px;
+    }
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;
+      opacity: 0; animation: fadeUp 0.8s ease 0.3s forwards;
+    }
+    .hero-eyebrow-line { width: 40px; height: 1px; background: var(--gold); }
+    .hero-title {
+      opacity: 0; animation: fadeUp 0.8s ease 0.6s forwards;
+      margin-bottom: 0.5rem;
+    }
+    .hero-subtitle {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3vw, 2.5rem);
+      font-style: italic; font-weight: 300;
+      color: var(--gold-light);
+      opacity: 0; animation: fadeUp 0.8s ease 0.8s forwards;
+      margin-bottom: 1.5rem;
+    }
+    .hero-desc {
+      max-width: 500px;
+      color: var(--text-light);
+      opacity: 0; animation: fadeUp 0.8s ease 1s forwards;
+      margin-bottom: 2.5rem;
+    }
+    .hero-actions {
+      display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+      opacity: 0; animation: fadeUp 0.8s ease 1.2s forwards;
+    }
+    .hero-scroll {
+      position: absolute; bottom: 3rem; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+      color: var(--gold); z-index: 2;
+      animation: bounce 2s ease-in-out infinite;
+    }
+    .hero-scroll span {
+      font-family: var(--font-ui); font-size: 0.6rem;
+      letter-spacing: 0.3em; text-transform: uppercase;
+    }
+    .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, var(--gold), transparent); }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ===== AVAILABILITY SEARCH ===== */
+    .availability-bar {
+      position: relative; z-index: 2; margin-top: 3rem;
+      background: rgba(13,27,42,0.95);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      display: flex; align-items: flex-end; gap: 1.5rem; flex-wrap: wrap;
+      border-left: 3px solid var(--gold);
+    }
+    .avail-field { display: flex; flex-direction: column; gap: 0.4rem; flex: 1; min-width: 140px; }
+    .avail-field label {
+      font-family: var(--font-ui); font-size: 0.6rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold);
+    }
+    .avail-field input, .avail-field select {
+      background: transparent; border: none;
+      border-bottom: 1px solid var(--border);
+      color: var(--white); padding: 0.5rem 0;
+      font-family: var(--font-body); font-size: 0.9rem;
+      outline: none; transition: border-color 0.3s;
+      cursor: pointer;
+      -webkit-appearance: none;
+    }
+    .avail-field input:focus, .avail-field select:focus { border-bottom-color: var(--gold); }
+    .avail-field select option { background: var(--navy-mid); }
+
+    /* ===== SECTION WRAPPER ===== */
+    .section { padding: 7rem 0; }
+    .section-alt { background: var(--navy-mid); }
+    .section-dark { background: var(--black); }
+    .section-header { text-align: center; margin-bottom: 4rem; }
+    .section-header p {
+      max-width: 600px; margin: 1.5rem auto 0;
+      color: var(--text-muted); font-size: 1rem;
+    }
+
+    /* ===== STATS STRIP ===== */
+    .stats-strip {
+      background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      padding: 2.5rem 0;
+    }
+    .stats-inner { display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 2rem; }
+    .stat-item { text-align: center; }
+    .stat-number {
+      font-family: var(--font-display); font-size: 2.5rem;
+      font-weight: 600; color: var(--black); line-height: 1;
+    }
+    .stat-label {
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(0,0,0,0.65); margin-top: 0.3rem;
+    }
+
+    /* ===== ABOUT SECTION ===== */
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 5rem; align-items: center;
+    }
+    .about-image-stack { position: relative; height: 500px; }
+    .about-img-main {
+      position: absolute; top: 0; left: 0;
+      width: 75%; height: 80%;
+      object-fit: cover;
+      border: 4px solid var(--navy-mid);
+      box-shadow: var(--shadow-deep);
+    }
+    .about-img-accent {
+      position: absolute; bottom: 0; right: 0;
+      width: 60%; height: 55%;
+      object-fit: cover;
+      border: 4px solid var(--navy-mid);
+      box-shadow: var(--shadow-deep);
+    }
+    .about-badge {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black);
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      z-index: 3;
+      box-shadow: 0 0 0 8px var(--navy), 0 0 0 12px var(--gold-dark);
+    }
+    .about-badge-year {
+      font-family: var(--font-display); font-size: 1.8rem;
+      font-weight: 600; line-height: 1;
+    }
+    .about-badge-label {
+      font-family: var(--font-ui); font-size: 0.55rem;
+      letter-spacing: 0.15em; text-transform: uppercase;
+    }
+    .about-values { display: flex; flex-direction: column; gap: 1.2rem; margin: 2rem 0; }
+    .value-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .value-icon {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: var(--gold-faint); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1rem;
+    }
+    .value-text h4 { font-size: 1rem; font-weight: 500; margin-bottom: 0.25rem; }
+    .value-text p { font-size: 0.85rem; color: var(--text-muted); }
+
+    /* ===== ROOMS SECTION ===== */
+    .rooms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2px; }
+    .room-card {
+      position: relative; overflow: hidden; cursor: pointer;
+      aspect-ratio: 4/5;
+    }
+    .room-card:first-child { grid-row: span 2; aspect-ratio: auto; }
+    .room-img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .room-card:hover .room-img { transform: scale(1.06); }
+    .room-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 60%);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 2rem;
+      transition: var(--transition);
+    }
+    .room-overlay-hover {
+      position: absolute; inset: 0;
+      background: rgba(13,27,42,0.9);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 2rem; text-align: center;
+      opacity: 0; transition: opacity 0.4s ease;
+      gap: 1rem;
+    }
+    .room-card:hover .room-overlay-hover { opacity: 1; }
+    .room-type { color: var(--gold); font-family: var(--font-ui); font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; }
+    .room-name { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; }
+    .room-price { font-family: var(--font-display); font-size: 1.1rem; color: var(--gold-light); }
+    .room-amenities { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .amenity-tag {
+      background: var(--gold-faint); border: 1px solid var(--border);
+      padding: 0.25rem 0.7rem;
+      font-family: var(--font-ui); font-size: 0.6rem;
+      letter-spacing: 0.1em; color: var(--gold);
+    }
+    .availability-badge {
+      display: inline-block; padding: 0.2rem 0.7rem;
+      font-family: var(--font-ui); font-size: 0.6rem; letter-spacing: 0.1em;
+    }
+    .available { background: rgba(46,160,67,0.2); border: 1px solid rgba(46,160,67,0.5); color: #2ea043; }
+    .limited { background: rgba(201,168,76,0.2); border: 1px solid var(--border); color: var(--gold); }
+
+    /* ===== RESTAURANT SECTION ===== */
+    .restaurant-layout {
+      display: grid; grid-template-columns: 1.2fr 1fr;
+      gap: 0; min-height: 600px;
+    }
+    .restaurant-visual { position: relative; overflow: hidden; }
+    .restaurant-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .restaurant-visual::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to right, transparent 70%, var(--navy-mid) 100%);
+    }
+    .restaurant-content {
+      background: var(--navy-mid);
+      padding: 4rem;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .menu-tabs { display: flex; gap: 0; margin: 2rem 0 1.5rem; }
+    .menu-tab {
+      flex: 1; padding: 0.7rem 1rem; text-align: center;
+      background: transparent; border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      cursor: pointer; transition: var(--transition);
+    }
+    .menu-tab.active { background: var(--gold); border-color: var(--gold); color: var(--black); }
+    .menu-tab:hover:not(.active) { color: var(--gold); border-color: var(--gold); }
+    .menu-list { display: none; }
+    .menu-list.active { display: block; }
+    .menu-item {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding: 1rem 0; border-bottom: 1px solid var(--border);
+    }
+    .menu-item:last-child { border-bottom: none; }
+    .menu-item-info h4 {
+      font-family: var(--font-display); font-size: 1.05rem; font-weight: 400;
+    }
+    .menu-item-info p { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.2rem; }
+    .menu-item-price {
+      font-family: var(--font-display); font-size: 1.1rem;
+      color: var(--gold); white-space: nowrap; margin-left: 1rem;
+    }
+
+    /* ===== RESERVATION SECTION ===== */
+    .reservation-container {
+      display: grid; grid-template-columns: 1fr 1.3fr;
+      gap: 0; overflow: hidden;
+    }
+    .reservation-visual {
+      position: relative; overflow: hidden; min-height: 500px;
+    }
+    .reservation-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .reservation-visual::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(13,27,42,0.3), rgba(13,27,42,0.7));
+    }
+    .reservation-visual-text {
+      position: absolute; bottom: 3rem; left: 3rem; z-index: 2;
+    }
+    .reservation-form-wrap {
+      background: var(--navy-mid);
+      padding: 4rem 3rem;
+    }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label {
+      font-family: var(--font-ui); font-size: 0.62rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      color: var(--white);
+      padding: 0.8rem 1rem;
+      font-family: var(--font-body); font-size: 0.9rem;
+      outline: none; transition: border-color 0.3s;
+      -webkit-appearance: none;
+      width: 100%;
+    }
+    .form-group select option { background: var(--navy-mid); }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--gold);
+      background: rgba(201,168,76,0.05);
+    }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    /* ===== GALLERY SECTION ===== */
+    .gallery-filter { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2.5rem; }
+    .filter-btn {
+      padding: 0.4rem 1.2rem; background: transparent;
+      border: 1px solid var(--border); color: var(--text-muted);
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      cursor: pointer; transition: var(--transition);
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--gold); border-color: var(--gold); color: var(--black);
+    }
+    .gallery-masonry {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 200px;
+      gap: 4px;
+    }
+    .gallery-item {
+      position: relative; overflow: hidden; cursor: pointer;
+    }
+    .gallery-item:nth-child(1), .gallery-item:nth-child(5) { grid-row: span 2; }
+    .gallery-item:nth-child(3) { grid-column: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: rgba(13,27,42,0.7);
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay-icon { color: var(--gold); font-size: 2rem; }
+
+    /* ===== SERVICES SECTION ===== */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: var(--border); }
+    .service-card {
+      background: var(--navy);
+      padding: 2.5rem 2rem;
+      display: flex; flex-direction: column; gap: 1rem;
+      transition: background 0.3s;
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; width: 3px; height: 0;
+      background: var(--gold);
+      transition: height 0.4s ease;
+    }
+    .service-card:hover { background: var(--navy-light); }
+    .service-card:hover::before { height: 100%; }
+    .service-icon {
+      width: 56px; height: 56px;
+      background: var(--gold-faint);
+      border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; color: var(--gold);
+      transition: var(--transition);
+    }
+    .service-card:hover .service-icon { background: var(--gold); color: var(--black); }
+    .service-name {
+      font-family: var(--font-display); font-size: 1.2rem; font-weight: 400;
+    }
+    .service-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
+
+    /* ===== REVIEWS SECTION ===== */
+    .reviews-slider { overflow: hidden; position: relative; }
+    .reviews-track {
+      display: flex; gap: 2rem;
+      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .review-card {
+      min-width: 380px; flex-shrink: 0;
+      background: var(--navy-light);
+      border: 1px solid var(--border);
+      padding: 2.5rem;
+      position: relative;
+    }
+    .review-card::before {
+      content: '"';
+      font-family: var(--font-display); font-size: 8rem; font-weight: 300;
+      color: var(--gold); opacity: 0.15;
+      position: absolute; top: -1rem; left: 1.5rem;
+      line-height: 1;
+    }
+    .stars { display: flex; gap: 3px; margin-bottom: 1rem; }
+    .star { color: var(--gold); font-size: 0.9rem; }
+    .review-text {
+      font-family: var(--font-display); font-size: 1.05rem;
+      font-style: italic; line-height: 1.7;
+      color: var(--text-light); margin-bottom: 1.5rem;
+    }
+    .reviewer { display: flex; align-items: center; gap: 1rem; }
+    .reviewer-avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--gold-dark); display: flex;
+      align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: 1.2rem; color: var(--black);
+    }
+    .reviewer-name { font-weight: 500; font-size: 0.95rem; }
+    .reviewer-origin { font-size: 0.78rem; color: var(--text-muted); }
+    .slider-controls { display: flex; gap: 0.5rem; margin-top: 2rem; justify-content: center; }
+    .slider-btn {
+      width: 40px; height: 40px;
+      background: transparent; border: 1px solid var(--border);
+      color: var(--gold); cursor: pointer; transition: var(--transition);
+      display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+    }
+    .slider-btn:hover { background: var(--gold); color: var(--black); border-color: var(--gold); }
+    .slider-dots { display: flex; gap: 0.5rem; align-items: center; margin-top: 1.5rem; justify-content: center; }
+    .slider-dot {
+      width: 6px; height: 6px; background: var(--border);
+      border-radius: 50%; cursor: pointer; transition: var(--transition);
+    }
+    .slider-dot.active { background: var(--gold); width: 24px; border-radius: 3px; }
+
+    /* ===== CONTACT SECTION ===== */
+    .contact-layout {
+      display: grid; grid-template-columns: 1fr 1.5fr;
+      gap: 4rem; align-items: start;
+    }
+    .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+    .contact-item { display: flex; gap: 1.2rem; align-items: flex-start; }
+    .contact-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      background: var(--gold-faint); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1rem;
+    }
+    .contact-item-label {
+      font-family: var(--font-ui); font-size: 0.6rem;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 0.3rem;
+    }
+    .contact-item-value { font-size: 0.95rem; color: var(--text-light); }
+    .map-container {
+      background: var(--navy-light); border: 1px solid var(--border);
+      min-height: 350px; overflow: hidden; position: relative;
+    }
+    .map-container iframe { width: 100%; height: 350px; border: none; filter: grayscale(20%) contrast(1.1); }
+    .map-overlay {
+      position: absolute; top: 1rem; left: 1rem;
+      background: rgba(13,27,42,0.95); border: 1px solid var(--border);
+      padding: 0.8rem 1.2rem;
+    }
+    .map-overlay span {
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.15em; color: var(--gold);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--black);
+      border-top: 1px solid var(--border);
+      padding: 4rem 0 2rem;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem; margin-bottom: 3rem;
+    }
+    .footer-brand { }
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 2rem; color: var(--gold); margin-bottom: 1rem;
+    }
+    .footer-about { font-size: 0.85rem; color: var(--text-muted); line-height: 1.8; margin-bottom: 1.5rem; }
+    .social-links { display: flex; gap: 0.7rem; }
+    .social-link {
+      width: 36px; height: 36px;
+      background: var(--gold-faint); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 0.85rem;
+      transition: var(--transition);
+    }
+    .social-link:hover { background: var(--gold); color: var(--black); }
+    .footer-col h4 {
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.25em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 1.2rem;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 0.7rem; }
+    .footer-links a {
+      font-size: 0.85rem; color: var(--text-muted);
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 2rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-legal { display: flex; gap: 2rem; flex-wrap: wrap; }
+    .footer-legal a { font-size: 0.78rem; color: var(--text-muted); transition: color 0.3s; }
+    .footer-legal a:hover { color: var(--gold); }
+    .footer-copy { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ===== WHATSAPP BUTTON ===== */
+    .whatsapp-btn {
+      position: fixed; bottom: 2.5rem; right: 2rem; z-index: 900;
+      width: 56px; height: 56px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 8px 24px rgba(37,211,102,0.4);
+      transition: var(--transition); cursor: pointer;
+      animation: pulse-whatsapp 3s infinite;
+    }
+    .whatsapp-btn:hover { transform: scale(1.1); box-shadow: 0 12px 32px rgba(37,211,102,0.6); }
+    .whatsapp-btn svg { width: 28px; height: 28px; fill: white; }
+    @keyframes pulse-whatsapp {
+      0%, 100% { box-shadow: 0 8px 24px rgba(37,211,102,0.4); }
+      50% { box-shadow: 0 8px 40px rgba(37,211,102,0.7); }
+    }
+    .whatsapp-tooltip {
+      position: absolute; right: 70px; top: 50%;
+      transform: translateY(-50%);
+      background: var(--navy); border: 1px solid var(--border);
+      padding: 0.4rem 0.8rem; white-space: nowrap;
+      font-family: var(--font-ui); font-size: 0.65rem;
+      letter-spacing: 0.1em; color: var(--gold);
+      opacity: 0; transition: opacity 0.3s; pointer-events: none;
+    }
+    .whatsapp-btn:hover .whatsapp-tooltip { opacity: 1; }
+
+    /* ===== MODAL ===== */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(0,0,0,0.85);
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none; transition: opacity 0.3s;
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal-content {
+      background: var(--navy-mid);
+      border: 1px solid var(--border);
+      padding: 3rem; max-width: 500px; width: 90%;
+      text-align: center;
+      transform: scale(0.9); transition: transform 0.3s;
+    }
+    .modal-overlay.open .modal-content { transform: scale(1); }
+    .modal-close {
+      position: absolute; top: 1rem; right: 1rem;
+      background: none; border: none;
+      color: var(--text-muted); font-size: 1.5rem; cursor: pointer;
+    }
+
+    /* ===== PAYMENT ===== */
+    .payment-icons { display: flex; gap: 0.7rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+    .payment-badge {
+      background: rgba(255,255,255,0.08); border: 1px solid var(--border);
+      padding: 0.3rem 0.7rem;
+      font-family: var(--font-ui); font-size: 0.6rem;
+      letter-spacing: 0.1em; color: var(--text-muted);
+    }
+    .secure-badge {
+      display: flex; align-items: center; gap: 0.4rem;
+      font-family: var(--font-ui); font-size: 0.62rem;
+      letter-spacing: 0.1em; color: var(--gold); margin-top: 0.8rem;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .reveal {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left {
+      opacity: 0; transform: translateX(-30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+    /* ===== TOAST NOTIFICATION ===== */
+    .toast {
+      position: fixed; bottom: 5rem; right: 2rem; z-index: 3000;
+      background: var(--navy-mid); border: 1px solid var(--gold);
+      padding: 1rem 1.5rem; max-width: 340px;
+      display: flex; align-items: center; gap: 1rem;
+      transform: translateX(150%); transition: transform 0.4s ease;
+      box-shadow: var(--shadow-gold);
+    }
+    .toast.show { transform: translateX(0); }
+    .toast-icon { color: var(--gold); font-size: 1.3rem; flex-shrink: 0; }
+    .toast-text { font-size: 0.85rem; }
+    .toast-text strong { color: var(--gold); display: block; margin-bottom: 0.2rem; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1100px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .restaurant-layout { grid-template-columns: 1fr; }
+      .reservation-container { grid-template-columns: 1fr; }
+      .reservation-visual { min-height: 250px; }
+    }
+    @media (max-width: 900px) {
+      .nav-links, .nav-right .lang-btns, .nav-right .btn-primary { display: none; }
+      .hamburger { display: flex; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image-stack { height: 300px; }
+      .contact-layout { grid-template-columns: 1fr; }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .gallery-masonry { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
+      .gallery-item:nth-child(3) { grid-column: span 1; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .display-title { font-size: 3rem; }
+      .section { padding: 4rem 0; }
+      .hero-content { padding-top: 100px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .availability-bar { flex-direction: column; }
+      .review-card { min-width: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-name">La Cayenna</span>
+        <span class="nav-logo-sub">Hotel & Restaurant · Haïti</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">À Propos</a>
+        <a href="#rooms">Chambres</a>
+        <a href="#restaurant">Restaurant</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <div class="lang-btns">
+          <button class="lang-btn active" onclick="switchLang('fr')">FR</button>
+          <button class="lang-btn" onclick="switchLang('en')">EN</button>
+          <button class="lang-btn" onclick="switchLang('cr')">KR</button>
+        </div>
+        <a href="#reservation" class="btn-primary">
+          <span>Réserver</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#about" onclick="toggleMenu()">À Propos</a>
+  <a href="#rooms" onclick="toggleMenu()">Chambres</a>
+  <a href="#restaurant" onclick="toggleMenu()">Restaurant</a>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#gallery" onclick="toggleMenu()">Galerie</a>
+  <a href="#reviews" onclick="toggleMenu()">Avis</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="#reservation" onclick="toggleMenu()" class="btn-primary" style="margin-top:1rem">Réserver</a>
+</div>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-line"></span>
+        <span class="eyebrow">Croix-des-Bouquets · Haïti</span>
+      </div>
+      <h1 class="display-title hero-title">
+        La <span class="gold-text italic">Cayenna</span>
+      </h1>
+      <p class="hero-subtitle">Confort, Luxe et Hospitalité</p>
+      <p class="hero-desc">Une expérience hôtelière et gastronomique d'exception au cœur d'Haïti. Découvrez un refuge de luxe où chaque détail est pensé pour votre bien-être.</p>
+      <div class="hero-actions">
+        <a href="#reservation" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Réserver Maintenant</span>
+        </a>
+        <a href="#rooms" class="btn-outline">Voir les Chambres</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Availability Bar -->
+  <div style="position:absolute;bottom:5rem;left:0;right:0;z-index:10;">
+    <div class="container">
+      <div class="availability-bar">
+        <div class="avail-field">
+          <label>Arrivée</label>
+          <input type="date" id="hero-checkin" onchange="updateSearch()">
+        </div>
+        <div class="avail-field">
+          <label>Départ</label>
+          <input type="date" id="hero-checkout" onchange="updateSearch()">
+        </div>
+        <div class="avail-field">
+          <label>Chambre</label>
+          <select>
+            <option value="">Toutes les chambres</option>
+            <option>Suite Royale</option>
+            <option>Suite Prestige</option>
+            <option>Chambre Deluxe</option>
+            <option>Chambre Standard</option>
+          </select>
+        </div>
+        <div class="avail-field">
+          <label>Voyageurs</label>
+          <select>
+            <option>1 adulte</option>
+            <option>2 adultes</option>
+            <option>2 adultes, 1 enfant</option>
+            <option>2 adultes, 2 enfants</option>
+          </select>
+        </div>
+        <button class="btn-primary" onclick="scrollToReservation()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Vérifier</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Découvrir</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS STRIP
+     ============================================================ -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-number">24</div>
+        <div class="stat-label">Chambres & Suites</div>
+      </div>
+      <div class="stat-item" style="border-left:1px solid rgba(0,0,0,0.15);border-right:1px solid rgba(0,0,0,0.15);padding:0 3rem;">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Clients Satisfaits</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">★ 4.9</div>
+        <div class="stat-label">Note Moyenne</div>
+      </div>
+      <div class="stat-item" style="border-left:1px solid rgba(0,0,0,0.15);padding-left:3rem;">
+        <div class="stat-number">24/7</div>
+        <div class="stat-label">Service Continu</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     À PROPOS
+     ============================================================ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-stack reveal-left">
+        <img class="about-img-main"
+          src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=85"
+          alt="La Cayenna Hotel exterior">
+        <img class="about-img-accent"
+          src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=85"
+          alt="Hotel lobby">
+        <div class="about-badge">
+          <span class="about-badge-year">2015</span>
+          <span class="about-badge-label">Fondé</span>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s">
+        <p class="eyebrow">Notre Histoire</p>
+        <h2 class="section-title" style="margin:1rem 0;">
+          Un Refuge de <span class="gold-text italic">Luxe</span> en Haïti
+        </h2>
+        <div class="divider" style="margin:1.5rem 0;"><span class="divider-icon">✦</span></div>
+        <p style="color:var(--text-muted);margin-bottom:1.5rem;">
+          Fondée avec une vision claire — offrir une hospitalité de classe mondiale au cœur d'Haïti — La Cayenna est née de la passion pour l'excellence et du désir de créer un espace où confort, luxe et chaleur se rencontrent harmonieusement.
+        </p>
+        <p style="color:var(--text-muted);margin-bottom:2rem;">
+          Situé à Croix-des-Bouquets, notre établissement est devenu la référence en matière d'hébergement et de gastronomie dans la région, accueillant voyageurs d'affaires et de loisirs avec le même dévouement.
+        </p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">✦</div>
+            <div class="value-text">
+              <h4>Excellence & Raffinement</h4>
+              <p>Chaque détail, du linge aux amenités, est sélectionné pour vous offrir le meilleur.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">♦</div>
+            <div class="value-text">
+              <h4>Hospitalité Authentique</h4>
+              <p>La chaleur haïtienne, combinée à un service de luxe international.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">◆</div>
+            <div class="value-text">
+              <h4>Gastronomie d'Exception</h4>
+              <p>Une cuisine qui mêle saveurs locales et techniques culinaires internationales.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#reservation" class="btn-primary" style="margin-top:1rem">
+          <span>Réserver votre séjour</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CHAMBRES & SUITES
+     ============================================================ -->
+<section id="rooms" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Nos Hébergements</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Chambres <span class="gold-text italic">&</span> Suites</h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <p>Chaque espace est conçu pour vous envelopper dans une atmosphère de sérénité et d'élégance raffinée.</p>
+    </div>
+  </div>
+  <div class="rooms-grid">
+    <!-- Suite Royale -->
+    <div class="room-card reveal">
+      <img class="room-img"
+        src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=85"
+        alt="Suite Royale">
+      <div class="room-overlay">
+        <p class="room-type">Suite Prestige</p>
+        <h3 class="room-name">Suite Royale</h3>
+        <p class="room-price">À partir de $280 / nuit</p>
+      </div>
+      <div class="room-overlay-hover">
+        <p class="room-type">Suite Prestige</p>
+        <h3 class="room-name">Suite Royale</h3>
+        <p class="room-price">$280 / nuit</p>
+        <div class="room-amenities">
+          <span class="amenity-tag">Balcon Privé</span>
+          <span class="amenity-tag">Jacuzzi</span>
+          <span class="amenity-tag">90m²</span>
+          <span class="amenity-tag">Vue Panoramique</span>
+        </div>
+        <span class="availability-badge available">Disponible</span>
+        <a href="#reservation" class="btn-primary" style="font-size:0.65rem;padding:0.7rem 1.5rem">Réserver</a>
+      </div>
+    </div>
+
+    <!-- Suite Exécutive -->
+    <div class="room-card reveal" style="transition-delay:0.1s">
+      <img class="room-img"
+        src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=700&q=85"
+        alt="Suite Exécutive">
+      <div class="room-overlay">
+        <p class="room-type">Suite</p>
+        <h3 class="room-name">Suite Exécutive</h3>
+        <p class="room-price">À partir de $190 / nuit</p>
+      </div>
+      <div class="room-overlay-hover">
+        <p class="room-type">Suite</p>
+        <h3 class="room-name">Suite Exécutive</h3>
+        <p class="room-price">$190 / nuit</p>
+        <div class="room-amenities">
+          <span class="amenity-tag">Salon séparé</span>
+          <span class="amenity-tag">65m²</span>
+          <span class="amenity-tag">Mini-bar</span>
+        </div>
+        <span class="availability-badge available">Disponible</span>
+        <a href="#reservation" class="btn-primary" style="font-size:0.65rem;padding:0.7rem 1.5rem">Réserver</a>
+      </div>
+    </div>
+
+    <!-- Chambre Deluxe -->
+    <div class="room-card reveal" style="transition-delay:0.2s">
+      <img class="room-img"
+        src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=700&q=85"
+        alt="Chambre Deluxe">
+      <div class="room-overlay">
+        <p class="room-type">Deluxe</p>
+        <h3 class="room-name">Chambre Deluxe</h3>
+        <p class="room-price">À partir de $130 / nuit</p>
+      </div>
+      <div class="room-overlay-hover">
+        <p class="room-type">Deluxe</p>
+        <h3 class="room-name">Chambre Deluxe</h3>
+        <p class="room-price">$130 / nuit</p>
+        <div class="room-amenities">
+          <span class="amenity-tag">King Bed</span>
+          <span class="amenity-tag">40m²</span>
+          <span class="amenity-tag">Télévision 55"</span>
+        </div>
+        <span class="availability-badge limited">2 restantes</span>
+        <a href="#reservation" class="btn-primary" style="font-size:0.65rem;padding:0.7rem 1.5rem">Réserver</a>
+      </div>
+    </div>
+
+    <!-- Chambre Standard -->
+    <div class="room-card reveal" style="transition-delay:0.3s">
+      <img class="room-img"
+        src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=700&q=85"
+        alt="Chambre Standard">
+      <div class="room-overlay">
+        <p class="room-type">Standard</p>
+        <h3 class="room-name">Chambre Standard</h3>
+        <p class="room-price">À partir de $90 / nuit</p>
+      </div>
+      <div class="room-overlay-hover">
+        <p class="room-type">Standard</p>
+        <h3 class="room-name">Chambre Standard</h3>
+        <p class="room-price">$90 / nuit</p>
+        <div class="room-amenities">
+          <span class="amenity-tag">Queen Bed</span>
+          <span class="amenity-tag">28m²</span>
+          <span class="amenity-tag">Clim.</span>
+        </div>
+        <span class="availability-badge available">Disponible</span>
+        <a href="#reservation" class="btn-primary" style="font-size:0.65rem;padding:0.7rem 1.5rem">Réserver</a>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:3rem">
+    <a href="#reservation" class="btn-outline">Voir toutes les disponibilités</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     RESTAURANT
+     ============================================================ -->
+<section id="restaurant" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Notre Table</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Restaurant <span class="gold-text italic">La Cayenna</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <p>Une expérience culinaire qui célèbre les saveurs haïtiennes avec une touche de raffinement international.</p>
+    </div>
+  </div>
+  <div class="container-wide">
+    <div class="restaurant-layout reveal">
+      <div class="restaurant-visual">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85" alt="Restaurant La Cayenna">
+      </div>
+      <div class="restaurant-content">
+        <p class="eyebrow">Menu Gastronomique</p>
+        <h3 style="font-family:var(--font-display);font-size:2rem;font-weight:400;margin:0.8rem 0;">
+          Saveurs d'Exception
+        </h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.5rem;">
+          Notre chef exécutif compose chaque jour une carte qui sublime les produits frais locaux.
+        </p>
+        <div class="menu-tabs">
+          <button class="menu-tab active" onclick="switchMenu('entrees', this)">Entrées</button>
+          <button class="menu-tab" onclick="switchMenu('plats', this)">Plats</button>
+          <button class="menu-tab" onclick="switchMenu('desserts', this)">Desserts</button>
+          <button class="menu-tab" onclick="switchMenu('boissons', this)">Boissons</button>
+        </div>
+        <div class="menu-list active" id="menu-entrees">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Carpaccio de Langouste</h4><p>Agrumes, huile d'olive, herbes fraîches</p></div>
+            <span class="menu-item-price">850 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Velouté de Giraumon</h4><p>Crème fraîche, noix de muscade, croûtons</p></div>
+            <span class="menu-item-price">600 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Salade César Premium</h4><p>Poulet grillé, parmesan, croûtons dorés</p></div>
+            <span class="menu-item-price">750 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Plateau de Charcuterie</h4><p>Sélection de charcuteries et fromages</p></div>
+            <span class="menu-item-price">1 200 HTG</span>
+          </div>
+        </div>
+        <div class="menu-list" id="menu-plats">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Langouste Grillée</h4><p>Beurre citronné, légumes de saison</p></div>
+            <span class="menu-item-price">2 800 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Griot Gourmet</h4><p>Porc mariné, pikliz maison, riz djon djon</p></div>
+            <span class="menu-item-price">1 600 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Filet de Bœuf Cayenna</h4><p>Sauce au poivre, pommes dauphines</p></div>
+            <span class="menu-item-price">2 200 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Poisson du Jour</h4><p>Cuisson du moment, herbes fraîches</p></div>
+            <span class="menu-item-price">1 800 HTG</span>
+          </div>
+        </div>
+        <div class="menu-list" id="menu-desserts">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Fondant au Chocolat</h4><p>Cœur coulant, glace vanille bourbon</p></div>
+            <span class="menu-item-price">550 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Crème Brûlée à la Mangue</h4><p>Mangue Madame Francis, tuile caramélisée</p></div>
+            <span class="menu-item-price">500 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Tiramisu Créole</h4><p>Café haïtien, rhum Barbancourt</p></div>
+            <span class="menu-item-price">480 HTG</span>
+          </div>
+        </div>
+        <div class="menu-list" id="menu-boissons">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Rhum Barbancourt 15 ans</h4><p>Dégustation, glaçon</p></div>
+            <span class="menu-item-price">800 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Cocktail Cayenna Signature</h4><p>Rhum, fruits tropicaux, menthe fraîche</p></div>
+            <span class="menu-item-price">650 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Jus Frais Tropicaux</h4><p>Mangue, maracudja, papaye, citron</p></div>
+            <span class="menu-item-price">350 HTG</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Café Haïtien Haut-de-Gamme</h4><p>Blue Mountain, espresso, americano</p></div>
+            <span class="menu-item-price">280 HTG</span>
+          </div>
+        </div>
+        <a href="tel:+50929432363" class="btn-ghost" style="margin-top:1.5rem">
+          Réservation table → +509 29 43 2363
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     RESERVATION SYSTEM
+     ============================================================ -->
+<section id="reservation" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Réservation en Ligne</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Votre Séjour <span class="gold-text italic">Idéal</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <p>Réservez en quelques minutes. Confirmation instantanée garantie.</p>
+    </div>
+  </div>
+  <div class="container-wide">
+    <div class="reservation-container reveal">
+      <div class="reservation-visual">
+        <img src="https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=85" alt="Réservation hôtel">
+        <div class="reservation-visual-text">
+          <p class="eyebrow">Meilleur tarif garanti</p>
+          <h3 style="font-family:var(--font-display);font-size:1.6rem;font-weight:400;margin-top:0.5rem">Réservez<br>directement ici</h3>
+        </div>
+      </div>
+      <div class="reservation-form-wrap">
+        <p class="eyebrow">Formulaire de Réservation</p>
+        <h3 style="font-family:var(--font-display);font-size:1.8rem;font-weight:400;margin:0.8rem 0 2rem">Vos Informations</h3>
+        <div class="form-grid" id="reservationForm">
+          <div class="form-group">
+            <label>Prénom *</label>
+            <input type="text" id="fname" placeholder="Jean-Pierre">
+          </div>
+          <div class="form-group">
+            <label>Nom *</label>
+            <input type="text" id="lname" placeholder="Dupont">
+          </div>
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" id="email" placeholder="votre@email.com">
+          </div>
+          <div class="form-group">
+            <label>Téléphone *</label>
+            <input type="tel" id="phone" placeholder="+509 __ __ ____">
+          </div>
+          <div class="form-group">
+            <label>Date d'Arrivée *</label>
+            <input type="date" id="checkin">
+          </div>
+          <div class="form-group">
+            <label>Date de Départ *</label>
+            <input type="date" id="checkout">
+          </div>
+          <div class="form-group">
+            <label>Type de Chambre *</label>
+            <select id="roomtype">
+              <option value="">Sélectionner...</option>
+              <option value="royal">Suite Royale — $280/nuit</option>
+              <option value="exec">Suite Exécutive — $190/nuit</option>
+              <option value="deluxe">Chambre Deluxe — $130/nuit</option>
+              <option value="standard">Chambre Standard — $90/nuit</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Nombre de Voyageurs</label>
+            <select id="guests">
+              <option>1 adulte</option>
+              <option>2 adultes</option>
+              <option>2 adultes, 1 enfant</option>
+              <option>2 adultes, 2 enfants</option>
+              <option>3 adultes</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label>Demandes Spéciales</label>
+            <textarea placeholder="Anniversaire, transfert aéroport, régime alimentaire..."></textarea>
+          </div>
+          <div class="form-group full">
+            <label>Méthode de Paiement</label>
+            <select id="payment">
+              <option>Carte de crédit (Visa / Mastercard)</option>
+              <option>Moneygram / Western Union</option>
+              <option>Virement bancaire</option>
+              <option>Paiement à l'hôtel</option>
+            </select>
+            <div class="payment-icons">
+              <span class="payment-badge">VISA</span>
+              <span class="payment-badge">MASTERCARD</span>
+              <span class="payment-badge">WESTERNUNION</span>
+              <span class="payment-badge">MONEYGRAM</span>
+            </div>
+            <div class="secure-badge">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+              Paiement 100% sécurisé et crypté
+            </div>
+          </div>
+          <div class="form-group full" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;">
+            <div id="price-estimate" style="font-family:var(--font-display);font-size:1.4rem;color:var(--gold);">
+              Estimation: —
+            </div>
+            <button class="btn-primary" onclick="submitReservation()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span>Confirmer la Réservation</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GALLERY
+     ============================================================ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Découvrir</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Notre <span class="gold-text italic">Galerie</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+    </div>
+    <div class="gallery-filter reveal">
+      <button class="filter-btn active" onclick="filterGallery('all', this)">Tout</button>
+      <button class="filter-btn" onclick="filterGallery('hotel', this)">Hôtel</button>
+      <button class="filter-btn" onclick="filterGallery('rooms', this)">Chambres</button>
+      <button class="filter-btn" onclick="filterGallery('restaurant', this)">Restaurant</button>
+      <button class="filter-btn" onclick="filterGallery('pool', this)">Piscine</button>
+    </div>
+    <div class="gallery-masonry reveal">
+      <div class="gallery-item" data-cat="hotel">
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80" alt="Hôtel">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="restaurant">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Restaurant">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="rooms">
+        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80" alt="Chambre">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="pool">
+        <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=600&q=80" alt="Piscine">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="rooms">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&q=80" alt="Suite">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="hotel">
+        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" alt="Hall">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="restaurant">
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=600&q=80" alt="Table">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+      <div class="gallery-item" data-cat="pool">
+        <img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=600&q=80" alt="Piscine">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">⊕</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES
+     ============================================================ -->
+<section id="services" class="section section-dark">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Ce que nous offrons</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Nos <span class="gold-text italic">Services</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <p>Tout ce dont vous avez besoin pour un séjour parfait, inclus dans votre réservation.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">📶</div>
+        <h3 class="service-name">Wi-Fi Premium</h3>
+        <p class="service-desc">Connexion haut débit illimitée dans toutes les chambres et espaces communs, sans frais supplémentaires.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-icon">☕</div>
+        <h3 class="service-name">Petit-Déjeuner Offert</h3>
+        <p class="service-desc">Un buffet généreux de spécialités locales et internationales, servi chaque matin de 6h30 à 10h30.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-icon">🚗</div>
+        <h3 class="service-name">Transfert Aéroport</h3>
+        <p class="service-desc">Service de navette depuis et vers l'aéroport Toussaint Louverture, disponible 24h/24.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.3s">
+        <div class="service-icon">🅿️</div>
+        <h3 class="service-name">Parking Sécurisé</h3>
+        <p class="service-desc">Parking privatif surveillé avec caméras et gardiennage permanent pour votre tranquillité.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.4s">
+        <div class="service-icon">🛎️</div>
+        <h3 class="service-name">Service en Chambre</h3>
+        <p class="service-desc">Menu complet disponible 24h/24, livré directement dans votre chambre en moins de 30 minutes.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.5s">
+        <div class="service-icon">🔐</div>
+        <h3 class="service-name">Sécurité 24h/24</h3>
+        <p class="service-desc">Équipe de sécurité professionnelle présente à toute heure, pour votre sérénité totale.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.6s">
+        <div class="service-icon">🏊</div>
+        <h3 class="service-name">Piscine & Spa</h3>
+        <p class="service-desc">Piscine extérieure chauffée et espace spa pour vous détendre après une journée bien remplie.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.7s">
+        <div class="service-icon">🎪</div>
+        <h3 class="service-name">Salle d'Événements</h3>
+        <p class="service-desc">Espace modulable pour conférences, mariages, séminaires et célébrations jusqu'à 200 personnes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     AVIS CLIENTS
+     ============================================================ -->
+<section id="reviews" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Ce qu'ils disent</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Avis de nos <span class="gold-text italic">Clients</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+    </div>
+    <div class="reviews-slider reveal" style="overflow:hidden;">
+      <div class="reviews-track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">« Un séjour absolument mémorable. Le personnel est d'une gentillesse exceptionnelle et les chambres dépassent toutes les attentes. La suite royale est un vrai bijou. »</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">M</div>
+            <div>
+              <p class="reviewer-name">Marie-Claude Bernard</p>
+              <p class="reviewer-origin">Port-au-Prince, Haïti</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">« La Cayenna est sans aucun doute le meilleur hôtel que j'ai visité en Haïti. La gastronomie est remarquable, le griot était divin ! Je recommande vivement. »</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">J</div>
+            <div>
+              <p class="reviewer-name">Jean-Robert Mercier</p>
+              <p class="reviewer-origin">Miami, États-Unis</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">« Service impeccable du début à la fin. Le transfert aéroport était ponctuel, la chambre splendide et le petit-déjeuner délicieux. Je reviendrai sans hésitation. »</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">S</div>
+            <div>
+              <p class="reviewer-name">Sophie Lafortune</p>
+              <p class="reviewer-origin">Montréal, Canada</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★½</div>
+          <p class="review-text">« Nous avons organisé notre séminaire d'entreprise ici. La salle de conférence est bien équipée, l'équipe très professionnelle. Un cadre idéal pour les événements. »</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">P</div>
+            <div>
+              <p class="reviewer-name">Philippe Désir</p>
+              <p class="reviewer-origin">Paris, France</p>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">« Une oasis de paix et d'élégance. La piscine est magnifique, le spa excellent. L'hôtel offre vraiment le luxe haïtien dans toute sa splendeur. Parfait ! »</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">N</div>
+            <div>
+              <p class="reviewer-name">Nathalie Célestin</p>
+              <p class="reviewer-origin">New York, États-Unis</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;">
+      <div class="slider-controls">
+        <button class="slider-btn" onclick="slide(-1)">←</button>
+        <button class="slider-btn" onclick="slide(1)">→</button>
+      </div>
+      <div class="slider-dots" id="sliderDots">
+        <div class="slider-dot active" onclick="goToSlide(0)"></div>
+        <div class="slider-dot" onclick="goToSlide(1)"></div>
+        <div class="slider-dot" onclick="goToSlide(2)"></div>
+        <div class="slider-dot" onclick="goToSlide(3)"></div>
+        <div class="slider-dot" onclick="goToSlide(4)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="eyebrow">Nous Contacter</p>
+      <h2 class="section-title" style="margin-top:0.8rem">Parlons-<span class="gold-text italic">nous</span></h2>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <p class="contact-item-label">Adresse</p>
+            <p class="contact-item-value">Santo 25, Carrefour Marassa #16<br>Croix-des-Bouquets, Haïti</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <p class="contact-item-label">Téléphone</p>
+            <a href="tel:+50929432363" class="contact-item-value" style="transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color=''">+509 29 43 2363</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <p class="contact-item-label">Email</p>
+            <a href="mailto:info@lacayenna.ht" class="contact-item-value" style="transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color=''">info@lacayenna.ht</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <p class="contact-item-label">Horaires</p>
+            <p class="contact-item-value">Réception : 24h/24 — 7j/7<br>Restaurant : 6h30 – 23h00</p>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.2!2d-72.1837!3d18.5812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCroix-des-Bouquets%2C+Ha%C3%AFti!5e0!3m2!1sfr!2s!4v1"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Localisation La Cayenna Hotel">
+          </iframe>
+          <div class="map-overlay">
+            <span>La Cayenna Hotel & Restaurant</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.2s">
+        <div style="background:var(--navy);border:1px solid var(--border);padding:3rem;">
+          <p class="eyebrow">Formulaire de Contact</p>
+          <h3 style="font-family:var(--font-display);font-size:1.8rem;font-weight:400;margin:0.8rem 0 2rem">
+            Envoyez-nous un Message
+          </h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Prénom</label>
+              <input type="text" id="c-fname" placeholder="Votre prénom">
+            </div>
+            <div class="form-group">
+              <label>Nom</label>
+              <input type="text" id="c-lname" placeholder="Votre nom">
+            </div>
+            <div class="form-group full">
+              <label>Email</label>
+              <input type="email" id="c-email" placeholder="votre@email.com">
+            </div>
+            <div class="form-group full">
+              <label>Sujet</label>
+              <select id="c-subject">
+                <option>Réservation</option>
+                <option>Événement privé</option>
+                <option>Question générale</option>
+                <option>Partenariat</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Message</label>
+              <textarea id="c-message" placeholder="Comment pouvons-nous vous aider ?" style="min-height:140px;"></textarea>
+            </div>
+            <div class="form-group full">
+              <button class="btn-primary" onclick="submitContact()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <span>Envoyer le Message</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid var(--border);">
+      <p class="eyebrow" style="margin-bottom:1rem">Rejoignez-nous</p>
+      <h2 style="font-family:var(--font-display);font-size:clamp(2rem,4vw,3.5rem);font-weight:300;">
+        Vivez l'Expérience <span class="gold-text italic">Cayenna</span>
+      </h2>
+      <div style="margin-top:2rem;">
+        <a href="#reservation" class="btn-primary">Réserver Maintenant</a>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">La Cayenna</div>
+        <p class="footer-about">Hotel & Restaurant de luxe situé au cœur de Croix-des-Bouquets, Haïti. Une expérience d'exception où confort, gastronomie et hospitalité se rencontrent.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Facebook">f</a>
+          <a href="#" class="social-link" title="Instagram">◎</a>
+          <a href="#" class="social-link" title="Twitter">✗</a>
+          <a href="https://wa.me/50929432363" class="social-link" title="WhatsApp">W</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="#about">À Propos</a>
+          <a href="#rooms">Chambres & Suites</a>
+          <a href="#restaurant">Restaurant</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Galerie</a>
+          <a href="#reviews">Avis Clients</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <div class="footer-links">
+          <a href="#">Piscine & Spa</a>
+          <a href="#">Salle d'Événements</a>
+          <a href="#">Transfert Aéroport</a>
+          <a href="#">Service en Chambre</a>
+          <a href="#">Wi-Fi Gratuit</a>
+          <a href="#">Parking Sécurisé</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-links" style="gap:1rem;">
+          <a href="tel:+50929432363">+509 29 43 2363</a>
+          <a href="mailto:info@lacayenna.ht">info@lacayenna.ht</a>
+          <a href="#">Santo 25, Carrefour Marassa #16</a>
+          <a href="#">Croix-des-Bouquets, Haïti</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 La Cayenna Hotel & Restaurant. Tous droits réservés.</p>
+      <div class="footer-legal">
+        <a href="#">Mentions Légales</a>
+        <a href="#">Politique de Confidentialité</a>
+        <a href="#">Conditions d'Utilisation</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING ELEMENTS
+     ============================================================ -->
+<!-- WhatsApp Button -->
+<a href="https://wa.me/50929432363?text=Bonjour%2C%20je%20souhaite%20faire%20une%20r%C3%A9servation%20%C3%A0%20La%20Cayenna%20Hotel." class="whatsapp-btn" target="_blank" rel="noopener" title="Nous contacter sur WhatsApp">
+  <div class="whatsapp-tooltip">Réserver sur WhatsApp</div>
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast">
+  <span class="toast-icon">✓</span>
+  <div class="toast-text">
+    <strong id="toast-title">Succès!</strong>
+    <span id="toast-message">Votre demande a été envoyée.</span>
+  </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div class="modal-overlay" id="modal">
+  <div class="modal-content" style="position:relative;">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div style="font-size:3rem;margin-bottom:1rem;">✦</div>
+    <p class="eyebrow" style="margin-bottom:0.5rem;">Confirmation</p>
+    <h3 style="font-family:var(--font-display);font-size:2rem;font-weight:400;color:var(--gold);margin-bottom:1rem;" id="modal-title">
+      Réservation Confirmée!
+    </h3>
+    <p id="modal-message" style="color:var(--text-muted);margin-bottom:2rem;font-size:0.9rem;">
+      Merci pour votre réservation. Notre équipe vous contactera sous 24h pour confirmer les détails.
+    </p>
+    <a href="https://wa.me/50929432363" class="btn-primary" target="_blank" style="margin:0 auto">
+      <span>Confirmer via WhatsApp</span>
+    </a>
+  </div>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+  // ===== NAVBAR SCROLL =====
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 80);
+  });
+
+  // ===== MOBILE MENU =====
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // ===== LANGUAGE SWITCHER =====
+  function switchLang(lang) {
+    document.body.className = lang !== 'fr' ? 'lang-' + lang : '';
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent.toLowerCase() === lang ||
+        (lang === 'cr' && btn.textContent === 'KR'));
+    });
+    // Update nav reserve button
+    const labels = { fr: 'Réserver', en: 'Book Now', cr: 'Rezève' };
+    const slogans = {
+      fr: 'Confort, Luxe et Hospitalité en Haïti',
+      en: 'Comfort, Luxury and Hospitality in Haiti',
+      cr: 'Konfò, Liks ak Ospitalite an Ayiti'
+    };
+  }
+
+  // ===== SCROLL REVEAL =====
+  const reveals = document.querySelectorAll('.reveal, .reveal-left');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+  reveals.forEach(el => observer.observe(el));
+
+  // ===== RESTAURANT MENU TABS =====
+  function switchMenu(id, btn) {
+    document.querySelectorAll('.menu-list').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.menu-tab').forEach(el => el.classList.remove('active'));
+    document.getElementById('menu-' + id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  // ===== GALLERY FILTER =====
+  function filterGallery(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      const show = cat === 'all' || item.dataset.cat === cat;
+      item.style.opacity = show ? '1' : '0.2';
+      item.style.transform = show ? 'scale(1)' : 'scale(0.97)';
+      item.style.transition = 'all 0.4s ease';
+    });
+  }
+
+  // ===== REVIEWS SLIDER =====
+  let currentSlide = 0;
+  const track = document.getElementById('reviewsTrack');
+  const dots = document.querySelectorAll('.slider-dot');
+  const cardWidth = 400; // card + gap
+
+  function updateSlider() {
+    const isMobile = window.innerWidth < 600;
+    const offset = isMobile ? currentSlide * 320 : currentSlide * cardWidth;
+    track.style.transform = `translateX(-${offset}px)`;
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
+  }
+
+  function slide(dir) {
+    const max = 4;
+    currentSlide = Math.max(0, Math.min(max, currentSlide + dir));
+    updateSlider();
+  }
+
+  function goToSlide(n) {
+    currentSlide = n;
+    updateSlider();
+  }
+
+  // Auto-slide
+  setInterval(() => {
+    currentSlide = (currentSlide + 1) % 5;
+    updateSlider();
+  }, 5000);
+
+  // ===== PRICE ESTIMATOR =====
+  const prices = { royal: 280, exec: 190, deluxe: 130, standard: 90 };
+  function updatePriceEstimate() {
+    const checkin = document.getElementById('checkin').value;
+    const checkout = document.getElementById('checkout').value;
+    const room = document.getElementById('roomtype').value;
+    if (checkin && checkout && room) {
+      const nights = Math.max(1, Math.round((new Date(checkout) - new Date(checkin)) / 86400000));
+      const total = prices[room] * nights;
+      document.getElementById('price-estimate').textContent =
+        `${nights} nuit${nights > 1 ? 's' : ''} · $${total} USD`;
+    }
+  }
+  ['checkin', 'checkout', 'roomtype'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('change', updatePriceEstimate);
+  });
+
+  // ===== DEFAULT DATES =====
+  const today = new Date();
+  const tomorrow = new Date(today);
+  tomorrow.setDate(tomorrow.getDate() + 1);
+  const dayAfter = new Date(today);
+  dayAfter.setDate(dayAfter.getDate() + 2);
+  const fmt = d => d.toISOString().split('T')[0];
+  const checkinEl = document.getElementById('checkin');
+  const checkoutEl = document.getElementById('checkout');
+  if (checkinEl) { checkinEl.value = fmt(tomorrow); checkinEl.min = fmt(today); }
+  if (checkoutEl) { checkoutEl.value = fmt(dayAfter); checkoutEl.min = fmt(tomorrow); }
+  const heroCheckin = document.getElementById('hero-checkin');
+  const heroCheckout = document.getElementById('hero-checkout');
+  if (heroCheckin) { heroCheckin.value = fmt(tomorrow); heroCheckin.min = fmt(today); }
+  if (heroCheckout) { heroCheckout.value = fmt(dayAfter); heroCheckout.min = fmt(tomorrow); }
+
+  // ===== SEARCH SYNC =====
+  function updateSearch() {
+    const ci = document.getElementById('hero-checkin').value;
+    const co = document.getElementById('hero-checkout').value;
+    if (checkinEl && ci) checkinEl.value = ci;
+    if (checkoutEl && co) checkoutEl.value = co;
+  }
+
+  function scrollToReservation() {
+    document.getElementById('reservation').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // ===== TOAST =====
+  function showToast(title, message) {
+    document.getElementById('toast-title').textContent = title;
+    document.getElementById('toast-message').textContent = message;
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 4000);
+  }
+
+  // ===== MODAL =====
+  function showModal(title, message) {
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-message').textContent = message;
+    document.getElementById('modal').classList.add('open');
+  }
+
+  function closeModal() {
+    document.getElementById('modal').classList.remove('open');
+  }
+
+  document.getElementById('modal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  // ===== RESERVATION SUBMIT =====
+  function submitReservation() {
+    const fname = document.getElementById('fname').value;
+    const email = document.getElementById('email').value;
+    const checkin = document.getElementById('checkin').value;
+    const checkout = document.getElementById('checkout').value;
+    const room = document.getElementById('roomtype').value;
+
+    if (!fname || !email || !checkin || !checkout || !room) {
+      showToast('⚠ Champs requis', 'Veuillez remplir tous les champs obligatoires.');
+      return;
+    }
+
+    const roomNames = { royal: 'Suite Royale', exec: 'Suite Exécutive', deluxe: 'Chambre Deluxe', standard: 'Chambre Standard' };
+    const nights = Math.max(1, Math.round((new Date(checkout) - new Date(checkin)) / 86400000));
+    const total = prices[room] * nights;
+
+    showModal(
+      '🏨 Réservation Reçue!',
+      `Merci ${fname}! Votre demande pour la ${roomNames[room]} du ${new Date(checkin).toLocaleDateString('fr-FR')} au ${new Date(checkout).toLocaleDateString('fr-FR')} (${nights} nuit${nights>1?'s':''} — $${total} USD) a été reçue. Notre équipe vous contactera à ${email} dans les 24 heures pour confirmer votre réservation.`
+    );
+
+    // WhatsApp fallback
+    const msg = `Réservation La Cayenna Hotel:%0ARésident: ${fname}%0AChambre: ${roomNames[room]}%0AArrivée: ${checkin}%0ADépart: ${checkout}%0ANuits: ${nights}%0ATotal: $${total} USD`;
+    document.querySelector('#modal .btn-primary').href = `https://wa.me/50929432363?text=${msg}`;
+  }
+
+  // ===== CONTACT SUBMIT =====
+  function submitContact() {
+    const fname = document.getElementById('c-fname').value;
+    const email = document.getElementById('c-email').value;
+    const message = document.getElementById('c-message').value;
+
+    if (!fname || !email || !message) {
+      showToast('⚠ Champs requis', 'Veuillez remplir tous les champs.');
+      return;
+    }
+
+    showModal(
+      '✉ Message Envoyé!',
+      `Merci ${fname}! Votre message a bien été reçu. Notre équipe vous répondra à ${email} dans les meilleurs délais.`
+    );
+
+    document.getElementById('c-fname').value = '';
+    document.getElementById('c-email').value = '';
+    document.getElementById('c-message').value = '';
+  }
+
+  // ===== PARALLAX HERO =====
+  window.addEventListener('scroll', () => {
+    const heroSection = document.getElementById('hero');
+    const scrolled = window.scrollY;
+    if (scrolled < window.innerHeight) {
+      const heroBg = heroSection.querySelector('.hero-bg');
+      if (heroBg) heroBg.style.transform = `scale(1.05) translateY(${scrolled * 0.3}px)`;
+    }
+  });
+
+  // ===== KEYBOARD ESC FOR MODAL/MENU =====
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeModal();
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+  });
+
+  console.log('%c La Cayenna Hotel & Restaurant ', 'color: #C9A84C; font-size: 18px; font-weight: bold; background: #0D1B2A; padding: 10px 20px;');
+  console.log('%c Croix-des-Bouquets, Haïti | +509 29 43 2363 ', 'color: #888; font-size: 12px;');
+</script>
+</body>
+</html>
